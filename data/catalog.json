@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generator": "SkillScope V4 GitHub Collector",
-  "last_checked": "2026-12-11T03:32:25Z",
+  "last_checked": "2026-12-11T20:56:31Z",
   "sources_scanned": [
     "anthropics/skills (11)",
     "openai/plugins (282)",
@@ -12,7 +12,7 @@
   "source_errors": [],
   "resource_count": 420,
   "new_count": 0,
-  "updated_count": 0,
+  "updated_count": 3,
   "resources": [
     {
       "id": "AUTO-ce460a0e68d7fe292286",
@@ -8388,12 +8388,12 @@
       "added": "2026-10-20",
       "sourceRepo": "vercel-labs/agent-skills",
       "sourcePath": "skills/react-best-practices/SKILL.md",
-      "blobSha": "237988de4a66dd8a71d30a2c24ebe1a86b58d04e",
-      "lastSeenAt": "2026-10-20T17:10:56Z",
+      "blobSha": "f5a51b96071cb285913badc2376c2aa56d9124a7",
+      "lastSeenAt": "2026-12-11T20:56:30Z",
       "discoveredAt": "2026-10-20T17:10:56Z",
       "githubUpdated": "",
-      "checkedAt": "2026-10-20T17:10:56Z",
-      "updatedAt": "2026-10-20T17:10:56Z"
+      "checkedAt": "2026-12-11T20:56:30Z",
+      "updatedAt": "2026-12-11T20:56:30Z"
     },
     {
       "id": "AUTO-c55eac0ab4796e6603c2",
@@ -8417,12 +8417,12 @@
       "added": "2026-10-20",
       "sourceRepo": "vercel-labs/agent-skills",
       "sourcePath": "skills/react-native-skills/SKILL.md",
-      "blobSha": "73401865dd7440a43c5243b107a3763e0d2f4aae",
-      "lastSeenAt": "2026-10-20T17:10:57Z",
+      "blobSha": "904f7ddcb6767530b02ee18468df1b617fe59ce0",
+      "lastSeenAt": "2026-12-11T20:56:31Z",
       "discoveredAt": "2026-10-20T17:10:57Z",
       "githubUpdated": "",
-      "checkedAt": "2026-10-20T17:10:57Z",
-      "updatedAt": "2026-10-20T17:10:57Z"
+      "checkedAt": "2026-12-11T20:56:31Z",
+      "updatedAt": "2026-12-11T20:56:31Z"
     },
     {
       "id": "AUTO-14e50a5c158d65c6d34b",
@@ -8446,12 +8446,12 @@
       "added": "2026-10-20",
       "sourceRepo": "vercel-labs/agent-skills",
       "sourcePath": "skills/react-view-transitions/SKILL.md",
-      "blobSha": "665db73fe55b2504d1123857f14606472cdefd0a",
-      "lastSeenAt": "2026-10-27T06:18:42Z",
+      "blobSha": "02fe6393105985130408cab4ad07deee8f17411f",
+      "lastSeenAt": "2026-12-11T20:56:31Z",
       "discoveredAt": "2026-10-20T17:10:57Z",
       "githubUpdated": "",
-      "checkedAt": "2026-10-27T06:18:42Z",
-      "updatedAt": "2026-10-27T06:18:42Z"
+      "checkedAt": "2026-12-11T20:56:31Z",
+      "updatedAt": "2026-12-11T20:56:31Z"
     },
     {
       "id": "AUTO-7af05decb1284836c1f0",
