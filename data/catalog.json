@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generator": "SkillScope V4 GitHub Collector",
-  "last_checked": "2026-12-14T07:57:53Z",
+  "last_checked": "2026-12-15T05:13:01Z",
   "sources_scanned": [
     "anthropics/skills (11)",
-    "openai/plugins (282)",
+    "openai/plugins (283)",
     "vercel-labs/agent-skills (5)",
     "microsoft/skills (185)",
     "vercel-labs/skills (5)"
@@ -12,7 +12,7 @@
   "source_errors": [],
   "resource_count": 420,
   "new_count": 0,
-  "updated_count": 0,
+  "updated_count": 1,
   "resources": [
     {
       "id": "AUTO-ce460a0e68d7fe292286",
@@ -833,7 +833,7 @@
       "subtype": "Agent Skill",
       "category": "AI生产力",
       "group": "有趣的创新型 Skills",
-      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+      "description": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.",
       "scenario": "适用领域：有趣的创新型 Skills。仅为目录发现结果，使用前需阅读 SKILL.md、依赖与权限说明。",
       "provider": "Vercel 社区",
       "platform": "视来源仓库与本地客户端而定，未进行兼容性实测",
@@ -848,12 +848,12 @@
       "added": "2026-10-20",
       "sourceRepo": "vercel-labs/skills",
       "sourcePath": "skills/find-skills/SKILL.md",
-      "blobSha": "a41bdd074bb587afd861332cf2f473f3154de4d7",
-      "lastSeenAt": "2026-10-20T17:10:58Z",
+      "blobSha": "00abfade80501c39f98be417e03e062ca4f97123",
+      "lastSeenAt": "2026-12-15T05:13:01Z",
       "discoveredAt": "2026-10-20T17:10:58Z",
       "githubUpdated": "",
-      "checkedAt": "2026-10-20T17:10:58Z",
-      "updatedAt": "2026-10-20T17:10:58Z"
+      "checkedAt": "2026-12-15T05:13:01Z",
+      "updatedAt": "2026-12-15T05:13:01Z"
     },
     {
       "id": "AUTO-18940a473cd6e1ad540c",
