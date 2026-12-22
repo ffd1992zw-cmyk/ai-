@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generator": "SkillScope V4 GitHub Collector",
-  "last_checked": "2026-12-22T08:57:22Z",
+  "last_checked": "2026-12-22T21:59:39Z",
   "sources_scanned": [
     "anthropics/skills (11)",
     "openai/plugins (283)",
@@ -5720,12 +5720,12 @@
       "added": "2026-10-19",
       "sourceRepo": "anthropics/skills",
       "sourcePath": "skills/claude-api/SKILL.md",
-      "blobSha": "7b446b48691ed450680cb45b3f48a53e40f037b4",
-      "lastSeenAt": "2026-12-04T19:06:42Z",
+      "blobSha": "d3ad2abe9e3af8057413b88224e3f25460f76640",
+      "lastSeenAt": "2026-12-22T21:59:39Z",
       "discoveredAt": "2026-10-19T16:59:47Z",
       "githubUpdated": "",
-      "checkedAt": "2026-12-04T19:06:42Z",
-      "updatedAt": "2026-12-04T19:06:42Z"
+      "checkedAt": "2026-12-22T21:59:39Z",
+      "updatedAt": "2026-12-22T21:59:39Z"
     },
     {
       "id": "AUTO-5ba56787e99070449f56",
