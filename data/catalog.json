@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generator": "SkillScope V4 GitHub Collector",
-  "last_checked": "2026-12-28T08:09:50Z",
+  "last_checked": "2026-12-29T02:25:41Z",
   "sources_scanned": [
     "anthropics/skills (11)",
     "openai/plugins (283)",
@@ -12,7 +12,7 @@
   "source_errors": [],
   "resource_count": 420,
   "new_count": 0,
-  "updated_count": 0,
+  "updated_count": 1,
   "resources": [
     {
       "id": "AUTO-ce460a0e68d7fe292286",
@@ -848,12 +848,12 @@
       "added": "2026-10-20",
       "sourceRepo": "vercel-labs/skills",
       "sourcePath": "skills/find-skills/SKILL.md",
-      "blobSha": "822c359b75f17f751fc127cc6117e0b64ccf9e37",
-      "lastSeenAt": "2026-12-22T08:57:22Z",
+      "blobSha": "bfc18b32d5be944facea2156704c9cb5cf137741",
+      "lastSeenAt": "2026-12-29T02:25:41Z",
       "discoveredAt": "2026-10-20T17:10:58Z",
       "githubUpdated": "",
-      "checkedAt": "2026-12-22T08:57:22Z",
-      "updatedAt": "2026-12-22T08:57:22Z"
+      "checkedAt": "2026-12-29T02:25:41Z",
+      "updatedAt": "2026-12-29T02:25:41Z"
     },
     {
       "id": "AUTO-18940a473cd6e1ad540c",
