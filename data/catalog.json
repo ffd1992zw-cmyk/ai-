@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generator": "SkillScope V4 GitHub Collector",
-  "last_checked": "2027-01-01T00:40:14Z",
+  "last_checked": "2027-01-01T17:27:45Z",
   "sources_scanned": [
     "anthropics/skills (11)",
     "openai/plugins (283)",
